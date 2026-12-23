@@ -1,6 +1,6 @@
 {
  "ten": "Kho chức năng TechCourse Hub",
- "cap_nhat": "2026-12-20",
+ "cap_nhat": "2026-12-23",
  "hub": {
   "version": "1.2",
   "link": "https://techcourse.vn",
@@ -15,6 +15,7 @@
   "Bất động sản",
   "Cho thuê",
   "Dịch vụ",
+  "Gara ô tô",
   "Giáo dục - Trung tâm",
   "Gym - Lớp học",
   "Kỹ thuật - Bảo trì",
@@ -1203,6 +1204,72 @@
      "noi_dung": ""
     }
    ]
+  },
+  {
+   "id": "gara_oto",
+   "ten": "Gara ô tô – chăm sóc xe",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-23",
+   "requires_engine": "1.3",
+   "nganh": [
+    "Gara ô tô",
+    "Sửa chữa"
+   ],
+   "tu_khoa": [
+    "gara",
+    "ô tô",
+    "biển số",
+    "bảo dưỡng",
+    "detailing",
+    "rửa xe",
+    "phát sinh"
+   ],
+   "tom_tat": "Tiếp nhận xe có ảnh, báo giá phát sinh khách duyệt qua link Zalo, tiến độ, thu tiền QR, bảo hành, nhắc bảo dưỡng",
+   "mo_ta": "Tiếp nhận xe (biển số, km, ảnh hiện trạng), báo giá phụ tùng + tiền công, khách duyệt phát sinh qua link Zalo, tiến độ sửa, thu tiền QR, bảo hành và nhắc bảo dưỡng định kỳ.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/gara_oto-1.0.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "thong_bao"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-23",
+     "noi_dung": "Bản đầu: xe, lệnh sửa chữa, phát sinh duyệt qua link, nhắc bảo dưỡng."
+    }
+   ]
+  },
+  {
+   "id": "bo_gara_oto",
+   "ten": "Bộ ngành: Gara ô tô – Chăm sóc xe",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-23",
+   "requires_engine": "1.3",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành và dữ liệu mẫu cho bộ «Gara ô tô – Chăm sóc xe».",
+   "mo_ta": "Tên gọi theo ngành và dữ liệu mẫu cho bộ «Gara ô tô – Chăm sóc xe».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_gara_oto-1.0.0.tcp",
+   "loai": [
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-23",
+     "noi_dung": ""
+    }
+   ]
   }
  ],
  "bo_nganh": [
@@ -1428,6 +1495,25 @@
     "nhan_su_luong",
     "bao_cao_chuan",
     "bo_van_phong"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "gara_oto",
+   "ten": "Gara ô tô – Chăm sóc xe",
+   "mo_ta": "Tiếp nhận xe có ảnh hiện trạng, báo giá phụ tùng + công, khách duyệt phát sinh qua link Zalo, tiến độ sửa, thu tiền QR, bảo hành, nhắc bảo dưỡng.",
+   "icon": "🚗",
+   "thu_tu": 13,
+   "goi": [
+    "ban_hang",
+    "kho",
+    "thu_chi",
+    "gara_oto",
+    "lich_hen",
+    "bao_cao_chuan",
+    "bo_gara_oto"
    ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
