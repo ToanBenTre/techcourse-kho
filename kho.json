@@ -1,0 +1,1437 @@
+{
+ "ten": "Kho chức năng TechCourse Hub",
+ "cap_nhat": "2026-12-20",
+ "hub": {
+  "version": "1.2",
+  "link": "https://techcourse.vn",
+  "ghi_chu": ""
+ },
+ "nganh": [
+  "Agency - Marketing",
+  "Bán lẻ",
+  "Bán online",
+  "Bán sỉ - Phân phối",
+  "Bán sỉ - phân phối",
+  "Bất động sản",
+  "Cho thuê",
+  "Dịch vụ",
+  "Giáo dục - Trung tâm",
+  "Gym - Lớp học",
+  "Kỹ thuật - Bảo trì",
+  "Mọi ngành",
+  "Nha khoa - Phòng khám",
+  "Nhà trọ - cho thuê",
+  "Quán ăn - Cà phê",
+  "Spa - Salon",
+  "Sản xuất",
+  "Sửa chữa",
+  "Sự kiện - Cưới hỏi",
+  "Trà sữa - Đồ uống",
+  "Văn phòng",
+  "Xe máy",
+  "Xây dựng - Nội thất",
+  "Điện thoại - Điện máy"
+ ],
+ "goi": [
+  {
+   "id": "ban_hang",
+   "ten": "Bán hàng, kho, công nợ",
+   "version": "1.2",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Khách hàng, sản phẩm, nhập kho, đơn hàng nhiều dòng, thu tiền, công nợ, báo giá có VietQR",
+   "mo_ta": "Khách hàng, sản phẩm, nhập kho, đơn hàng nhiều dòng, thu tiền, công nợ, báo giá có VietQR",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/ban_hang-1.2.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "mau_in"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.2",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "kho",
+   "ten": "Kho hàng – tồn kho",
+   "version": "1.1.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Cài thêm cho Bán hàng: nhập kho, tồn kho từng sản phẩm, chặn bán quá tồn, cảnh báo hết hàng, giá trị tồn.",
+   "mo_ta": "Cài thêm cho Bán hàng: nhập kho, tồn kho từng sản phẩm, chặn bán quá tồn, cảnh báo hết hàng, giá trị tồn.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/kho-1.1.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "thu_chi",
+   "ten": "Sổ thu chi hộ kinh doanh",
+   "version": "1.2.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Ghi thu chi hằng ngày, tự cộng theo tháng, lãi lỗ dòng tiền, lưu chứng từ",
+   "mo_ta": "Ghi thu chi hằng ngày, tự cộng theo tháng, lãi lỗ dòng tiền, lưu chứng từ",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/thu_chi-1.2.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.2.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "chuoi_ban_hang",
+   "ten": "Báo giá → Đơn hàng → Thu tiền",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [
+    "Bán sỉ - phân phối",
+    "Dịch vụ",
+    "Xây dựng - Nội thất",
+    "Bán lẻ"
+   ],
+   "tu_khoa": [
+    "báo giá",
+    "chuỗi chứng từ",
+    "copy to",
+    "đối soát",
+    "công nợ"
+   ],
+   "tom_tat": "Báo giá → đơn → thu tiền 1 chạm, tự đối soát",
+   "mo_ta": "Báo giá có dòng hàng. Khách đồng ý: bấm 'Lên đơn hàng' là ra đơn đủ khách + hàng, không nhập lại. Đơn còn nợ: bấm 'Lập phiếu thu' là ra phiếu thu đúng số còn nợ. Đối soát tự báo đơn hoàn tất chưa thu, thu vượt, báo giá đồng ý mà quên lên đơn.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/chuoi_ban_hang-1.0.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "ngon_ngu",
+    "doi_soat"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "mua_hang",
+   "ten": "Mua hàng - công nợ nhà cung cấp",
+   "version": "1.1.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Bán lẻ",
+    "Bán sỉ - Phân phối"
+   ],
+   "tu_khoa": [
+    "nhập hàng",
+    "nhà cung cấp",
+    "công nợ phải trả",
+    "phiếu chi",
+    "mua hàng"
+   ],
+   "tom_tat": "Mua hàng cộng thẳng vào tồn kho, theo dõi nợ nhà cung cấp",
+   "mo_ta": "Phiếu mua hàng tự cộng tồn kho, công nợ phải trả nhà cung cấp, phiếu chi. Cần mẫu Bán hàng",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/mua_hang-1.1.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "khach_tiem_nang",
+   "ten": "Khách hàng tiềm năng (CRM)",
+   "version": "1.1.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Mọi ngành",
+    "Bất động sản",
+    "Dịch vụ",
+    "Bán sỉ - Phân phối"
+   ],
+   "tu_khoa": [
+    "CRM",
+    "chăm sóc khách",
+    "lead",
+    "telesale",
+    "phễu",
+    "gọi lại",
+    "chốt đơn"
+   ],
+   "tom_tat": "Không quên gọi lại khách: phễu theo giai đoạn, lịch chăm sóc, nhắc hôm nay",
+   "mo_ta": "Theo dõi khách tiềm năng theo giai đoạn, lịch chăm sóc, nhắc gọi lại, phễu bán hàng",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/khach_tiem_nang-1.1.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "thong_bao",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "phan_cong_nhan_vien",
+   "ten": "Phân công khách hàng cho nhân viên",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.0",
+   "nganh": [
+    "Bán lẻ",
+    "Bán sỉ - phân phối",
+    "Dịch vụ"
+   ],
+   "tu_khoa": [],
+   "tom_tat": "Mỗi khách hàng, đơn hàng có Người phụ trách. Nhân viên bán hàng chỉ thấy khách và đơn của mình; quản lý thấy hết. Báo nợ quá hạn thẳng cho người phụ trách.",
+   "mo_ta": "Mỗi khách hàng, đơn hàng có Người phụ trách. Nhân viên bán hàng chỉ thấy khách và đơn của mình; quản lý thấy hết. Báo nợ quá hạn thẳng cho người phụ trách.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/phan_cong_nhan_vien-1.0.0.tcp",
+   "loai": [
+    "mo_rong",
+    "bao_cao",
+    "thong_bao",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "bao_cao_ban_hang",
+   "ten": "Báo cáo bán hàng nâng cao",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Bán lẻ",
+    "Bán sỉ - Phân phối"
+   ],
+   "tu_khoa": [
+    "báo cáo",
+    "phân tích",
+    "doanh thu",
+    "công nợ"
+   ],
+   "tom_tat": "5 báo cáo phân tích bán hàng, cần gói Bán hàng",
+   "mo_ta": "Thêm 5 báo cáo cho gói Bán hàng: khách mua nhiều, nợ theo khách, đơn theo trạng thái, doanh thu theo nhóm khách theo quý, sản phẩm theo tháng",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/bao_cao_ban_hang-1.0.0.tcp",
+   "loai": [
+    "bao_cao",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "bieu_do_ban_hang",
+   "ten": "Biểu đồ bán hàng",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Bán lẻ",
+    "Bán sỉ - Phân phối"
+   ],
+   "tu_khoa": [
+    "biểu đồ",
+    "dashboard",
+    "tổng quan"
+   ],
+   "tom_tat": "4 biểu đồ cho màn hình Tổng quan, cần gói Bán hàng",
+   "mo_ta": "Thêm 4 biểu đồ vào Tổng quan: đơn theo ngày, cơ cấu trạng thái đơn, top tồn kho, công nợ theo khách",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bieu_do_ban_hang-1.0.0.tcp",
+   "loai": [
+    "bieu_do",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "mau_in_phieu_giao_hang",
+   "ten": "Mẫu in phiếu giao hàng",
+   "version": "1.0.1",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Bán lẻ",
+    "Bán sỉ - Phân phối"
+   ],
+   "tu_khoa": [
+    "mẫu in",
+    "phiếu giao hàng",
+    "phiếu xuất kho",
+    "in"
+   ],
+   "tom_tat": "2 mẫu in cho Đơn hàng, cần gói Bán hàng",
+   "mo_ta": "Thêm nút in Phiếu giao hàng (không giá) và Phiếu xuất kho vào form Đơn hàng",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/mau_in_phieu_giao_hang-1.0.1.tcp",
+   "loai": [
+    "mau_in",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.1",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "bao_cao_chuan",
+   "ten": "Báo cáo chuẩn & xuất sổ sách",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.0",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Nhập – xuất – tồn theo kỳ, công nợ khách / nhà cung cấp, thu – chi – chênh lệch theo tháng; xuất sổ doanh thu, chi phí, thu tiền, hàng bán ra Excel. Bảng nào chưa cài thì báo cáo / mẫu đó tự ẩn.",
+   "mo_ta": "Nhập – xuất – tồn theo kỳ, công nợ khách / nhà cung cấp, thu – chi – chênh lệch theo tháng; xuất sổ doanh thu, chi phí, thu tiền, hàng bán ra Excel. Bảng nào chưa cài thì báo cáo / mẫu đó tự ẩn.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bao_cao_chuan-1.0.0.tcp",
+   "loai": [
+    "bao_cao"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "bo_thuong_mai",
+   "ten": "Bộ ngành: Thương mại – Phân phối",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Thương mại – Phân phối».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Thương mại – Phân phối».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_thuong_mai-1.0.0.tcp",
+   "loai": [],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "bo_ban_le",
+   "ten": "Bộ ngành: Cửa hàng bán lẻ (tạp hóa, thời trang, mỹ phẩm)",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Cửa hàng bán lẻ (tạp hóa, thời trang, mỹ phẩm)».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Cửa hàng bán lẻ (tạp hóa, thời trang, mỹ phẩm)».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_ban_le-1.0.0.tcp",
+   "loai": [
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "nhan_don_website",
+   "ten": "Nhận đơn & khách từ website",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [
+    "Bán lẻ",
+    "Bán online"
+   ],
+   "tu_khoa": [
+    "webhook",
+    "website",
+    "đơn online",
+    "form đăng ký",
+    "api"
+   ],
+   "tom_tat": "Đơn từ website tự vào Hub",
+   "mo_ta": "Web bán hàng / form đăng ký gửi đơn, khách thẳng vào Hub (webhook). Khách mới tự tạo theo số điện thoại, sản phẩm khớp theo mã. Gửi lại cùng đơn thì cập nhật, không tạo trùng.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/nhan_don_website-1.0.0.tcp",
+   "loai": [
+    "mo_rong",
+    "ngon_ngu",
+    "tu_dong"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "thong_bao_ban_hang",
+   "ten": "Thông báo bán hàng - kho - công nợ",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Bán lẻ",
+    "Bán sỉ - Phân phối"
+   ],
+   "tu_khoa": [
+    "thông báo",
+    "nhắc nhở",
+    "cảnh báo",
+    "tồn kho",
+    "nhắc nợ"
+   ],
+   "tom_tat": "Cảnh báo tồn kho, nhắc nợ, đơn trễ giao tới đúng người phụ trách",
+   "mo_ta": "Tự báo cho đúng người: hàng sắp hết, khách nợ quá 30 ngày, đơn mới chưa giao sau 2 ngày, đơn lớn",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/thong_bao_ban_hang-1.0.0.tcp",
+   "loai": [
+    "thong_bao",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "bo_ban_online",
+   "ten": "Bộ ngành: Bán hàng online",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Bán hàng online».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Bán hàng online».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_ban_online-1.0.0.tcp",
+   "loai": [
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "quan_an",
+   "ten": "Quán ăn - cà phê",
+   "version": "1.0.1",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Quán ăn - Cà phê",
+    "Trà sữa - Đồ uống"
+   ],
+   "tu_khoa": [
+    "order",
+    "gọi món",
+    "thực đơn",
+    "bàn",
+    "quán nước",
+    "tính tiền"
+   ],
+   "tom_tat": "Gọi món theo bàn, in hóa đơn kèm QR, báo món bán chạy",
+   "mo_ta": "Thực đơn, bàn, gọi món, hóa đơn có mã QR, doanh thu theo ngày và món bán chạy",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/quan_an-1.0.1.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "mau_in",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.1",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "nhan_su_luong",
+   "ten": "Nhân sự - chấm công - lương",
+   "version": "1.0.1",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Mọi ngành",
+    "Bán lẻ",
+    "Quán ăn - Cà phê",
+    "Spa - Salon"
+   ],
+   "tu_khoa": [
+    "chấm công",
+    "tính lương",
+    "bảng lương",
+    "nhân viên",
+    "tạm ứng",
+    "ngày công"
+   ],
+   "tom_tat": "Chấm công hằng ngày, tự tính lương theo ngày công, in phiếu lương",
+   "mo_ta": "Hồ sơ nhân viên, chấm công theo ngày, bảng lương tháng, phiếu lương, tạm ứng",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/nhan_su_luong-1.0.1.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "mau_in",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.1",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "bo_quan_an",
+   "ten": "Bộ ngành: Quán ăn – Cà phê",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Quán ăn – Cà phê».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Quán ăn – Cà phê».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_quan_an-1.0.0.tcp",
+   "loai": [],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "homestay",
+   "ten": "Homestay, nhà nghỉ",
+   "version": "1.1.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.0",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Danh mục phòng, đặt phòng, tính số đêm, cọc, còn lại, phiếu xác nhận có VietQR",
+   "mo_ta": "Danh mục phòng, đặt phòng, tính số đêm, cọc, còn lại, phiếu xác nhận có VietQR",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/homestay-1.1.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "mau_in"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "bo_luu_tru",
+   "ten": "Bộ ngành: Homestay – Nhà nghỉ – Khách sạn mini",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Homestay – Nhà nghỉ – Khách sạn mini».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Homestay – Nhà nghỉ – Khách sạn mini».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_luu_tru-1.0.0.tcp",
+   "loai": [],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "vo_nha_tro",
+   "ten": "Vỏ ngành: Nhà trọ / cho thuê phòng",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [
+    "Nhà trọ - cho thuê"
+   ],
+   "tu_khoa": [
+    "nhà trọ",
+    "phòng trọ",
+    "cho thuê",
+    "vỏ ngành"
+   ],
+   "tom_tat": "Đổi tên cho nghề nhà trọ",
+   "mo_ta": "Không thêm bảng mới: chỉ đổi tên hiển thị của gói Bán hàng cho đúng nghề cho thuê phòng (Khách hàng → Người thuê, Sản phẩm → Phòng & dịch vụ…). Dữ liệu, công thức giữ nguyên. Gỡ gói là về tên cũ.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/vo_nha_tro-1.0.0.tcp",
+   "loai": [
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "bo_nha_tro",
+   "ten": "Bộ ngành: Nhà trọ – Căn hộ cho thuê",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Nhà trọ – Căn hộ cho thuê».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Nhà trọ – Căn hộ cho thuê».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_nha_tro-1.0.0.tcp",
+   "loai": [
+    "mau_in",
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "cho_thue",
+   "ten": "Cho thuê thiết bị - xe - đồ",
+   "version": "1.1.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Cho thuê",
+    "Xe máy",
+    "Sự kiện - Cưới hỏi"
+   ],
+   "tu_khoa": [
+    "thuê xe",
+    "thuê đồ",
+    "cho thuê",
+    "tiền cọc",
+    "quá hạn",
+    "máy móc",
+    "váy cưới"
+   ],
+   "tom_tat": "Hợp đồng thuê, tiền cọc, báo tài sản quá hạn chưa trả",
+   "mo_ta": "Quản lý tài sản cho thuê, hợp đồng, tiền cọc, ngày trả, báo quá hạn",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/cho_thue-1.1.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "mau_in",
+    "thong_bao",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "bo_cho_thue",
+   "ten": "Bộ ngành: Cho thuê thiết bị – xe – đồ sự kiện",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Cho thuê thiết bị – xe – đồ sự kiện».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Cho thuê thiết bị – xe – đồ sự kiện».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_cho_thue-1.0.0.tcp",
+   "loai": [],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "sua_chua",
+   "ten": "Tiệm sửa chữa, bảo hành",
+   "version": "1.4.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Sửa chữa",
+    "Điện thoại - Điện máy",
+    "Xe máy"
+   ],
+   "tu_khoa": [
+    "bảo hành",
+    "nhận máy",
+    "hẹn trả",
+    "linh kiện",
+    "laptop"
+   ],
+   "tom_tat": "Phiếu nhận máy, tiến độ sửa, báo máy trễ hẹn, thu tiền công + linh kiện",
+   "mo_ta": "Phiếu nhận máy, tiến độ sửa, báo giá sửa, hẹn trả, bảo hành",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/sua_chua-1.4.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "thong_bao"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.4.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Thêm ô Ảnh hiện trạng / trước – sau; gửi link cho khách xem tiến độ sửa."
+    }
+   ]
+  },
+  {
+   "id": "sua_chua_khach_may",
+   "ten": "Sửa chữa – Khách quen và máy của khách",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [
+    "Sửa chữa"
+   ],
+   "tu_khoa": [
+    "khách quen",
+    "IMEI",
+    "lịch sử sửa"
+   ],
+   "tom_tat": "Chọn khách quen, lưu máy theo IMEI, xem lịch sử sửa từng máy",
+   "mo_ta": "Phiếu sửa chọn được khách quen và máy đã lưu (IMEI / số máy): chọn xong tự điền tên, điện thoại, thiết bị. Khách vãng lai vẫn gõ tay như cũ. Mở một máy là thấy mọi lần sửa của máy đó.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/sua_chua_khach_may-1.0.0.tcp",
+   "loai": [
+    "chuc_nang"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "bo_sua_chua",
+   "ten": "Bộ ngành: Sửa chữa – Bảo hành (điện thoại, điện máy, xe)",
+   "version": "1.1.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Sửa chữa – Bảo hành (điện thoại, điện máy, xe)».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Sửa chữa – Bảo hành (điện thoại, điện máy, xe)».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_sua_chua-1.1.0.tcp",
+   "loai": [
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "lich_hen",
+   "ten": "Lịch hẹn khách",
+   "version": "1.2.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Spa - Salon",
+    "Nha khoa - Phòng khám",
+    "Gym - Lớp học"
+   ],
+   "tu_khoa": [
+    "đặt lịch",
+    "booking",
+    "hẹn",
+    "nail",
+    "tóc"
+   ],
+   "tom_tat": "Đặt lịch hẹn, xem lịch hôm nay, khách lỡ hẹn",
+   "mo_ta": "Đặt lịch hẹn theo nhân viên/dịch vụ, nhắc khách, báo lịch hôm nay",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/lich_hen-1.2.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.2.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "bo_spa_salon",
+   "ten": "Bộ ngành: Spa – Salon – Thẩm mỹ",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Spa – Salon – Thẩm mỹ».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Spa – Salon – Thẩm mỹ».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_spa_salon-1.0.0.tcp",
+   "loai": [
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "lop_hoc",
+   "ten": "Trung tâm - lớp học",
+   "version": "1.0.1",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.1",
+   "nganh": [
+    "Gym - Lớp học",
+    "Giáo dục - Trung tâm"
+   ],
+   "tu_khoa": [
+    "học phí",
+    "học viên",
+    "lớp học",
+    "ghi danh",
+    "trung tâm",
+    "gia sư",
+    "biên lai"
+   ],
+   "tom_tat": "Ghi danh học viên, thu học phí, báo học viên còn nợ",
+   "mo_ta": "Lớp học, học viên, ghi danh, học phí, công nợ học phí, biên lai",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": true,
+   "video": "",
+   "file": "goi/lop_hoc-1.0.1.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "mau_in",
+    "thong_bao",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.1",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "bo_dao_tao",
+   "ten": "Bộ ngành: Trung tâm đào tạo – Lớp học",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Trung tâm đào tạo – Lớp học».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Trung tâm đào tạo – Lớp học».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_dao_tao-1.0.0.tcp",
+   "loai": [
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "cong_viec_du_an",
+   "ten": "Công việc & dự án",
+   "version": "1.1.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [
+    "Dịch vụ",
+    "Xây dựng - Nội thất",
+    "Văn phòng",
+    "Agency - Marketing",
+    "Kỹ thuật - Bảo trì"
+   ],
+   "tu_khoa": [
+    "giao việc",
+    "task",
+    "kanban",
+    "dự án",
+    "tiến độ",
+    "gantt",
+    "trello"
+   ],
+   "tom_tat": "Giao việc kiểu Trello: kéo thả trạng thái, lịch, tiến độ dự án, file đính kèm",
+   "mo_ta": "Giao việc, theo dõi tiến độ dự án: bảng Kanban kéo thả, lịch, biểu đồ tiến độ, đính kèm ảnh/file, bình luận @nhắc tên, nhắc việc trễ hạn.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/cong_viec_du_an-1.1.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "thong_bao",
+    "ngon_ngu",
+    "tu_dong"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "de_nghi_duyet",
+   "ten": "Đề nghị & duyệt chi",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [
+    "Văn phòng",
+    "Xây dựng - Nội thất",
+    "Bán sỉ - phân phối",
+    "Sản xuất",
+    "Dịch vụ"
+   ],
+   "tu_khoa": [
+    "duyệt",
+    "đề nghị",
+    "tạm ứng",
+    "mua hàng",
+    "nghỉ phép",
+    "phê duyệt",
+    "approval"
+   ],
+   "tom_tat": "Đề nghị chi / mua hàng / nghỉ phép, duyệt nhiều cấp, có lịch sử và bình luận",
+   "mo_ta": "Đề nghị mua hàng, tạm ứng, thanh toán, nghỉ phép có quy trình duyệt nhiều cấp: nhân viên gửi, quản lý duyệt, trên 20 triệu chuyển giám đốc, kế toán chi. Duyệt rồi thì khóa, không ai sửa được.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/de_nghi_duyet-1.0.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "bo_dich_vu_du_an",
+   "ten": "Bộ ngành: Dịch vụ – Dự án (agency, IT, thi công nhỏ)",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Dịch vụ – Dự án (agency, IT, thi công nhỏ)».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Dịch vụ – Dự án (agency, IT, thi công nhỏ)».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_dich_vu_du_an-1.0.0.tcp",
+   "loai": [
+    "thuat_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  },
+  {
+   "id": "bo_van_phong",
+   "ten": "Bộ ngành: Văn phòng – Quản lý nội bộ",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-20",
+   "requires_engine": "1.2",
+   "nganh": [],
+   "tu_khoa": [],
+   "tom_tat": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Văn phòng – Quản lý nội bộ».",
+   "mo_ta": "Tên gọi theo ngành, mẫu in riêng và dữ liệu mẫu cho bộ «Văn phòng – Quản lý nội bộ».",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bo_van_phong-1.0.0.tcp",
+   "loai": [],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-20",
+     "noi_dung": ""
+    }
+   ]
+  }
+ ],
+ "bo_nganh": [
+  {
+   "id": "thuong_mai",
+   "ten": "Thương mại – Phân phối",
+   "mo_ta": "Bán sỉ / đại lý: báo giá → đơn → thu tiền, kho, mua hàng & công nợ NCC, khách tiềm năng, giao hàng.",
+   "icon": "🏭",
+   "thu_tu": 1,
+   "goi": [
+    "ban_hang",
+    "kho",
+    "thu_chi",
+    "chuoi_ban_hang",
+    "mua_hang",
+    "khach_tiem_nang",
+    "phan_cong_nhan_vien",
+    "bao_cao_ban_hang",
+    "bieu_do_ban_hang",
+    "mau_in_phieu_giao_hang",
+    "bao_cao_chuan",
+    "bo_thuong_mai"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "ban_le",
+   "ten": "Cửa hàng bán lẻ (tạp hóa, thời trang, mỹ phẩm)",
+   "mo_ta": "Bán tại quầy, nhiều thuế suất trong 1 hóa đơn, tồn kho, nhập hàng NCC, sổ thu chi.",
+   "icon": "🏪",
+   "thu_tu": 2,
+   "goi": [
+    "ban_hang",
+    "kho",
+    "thu_chi",
+    "mua_hang",
+    "bao_cao_ban_hang",
+    "bieu_do_ban_hang",
+    "bao_cao_chuan",
+    "bo_ban_le"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "ban_online",
+   "ten": "Bán hàng online",
+   "mo_ta": "Đơn từ website / Facebook / Zalo, giao hàng, thông báo đơn mới, chăm sóc khách tiềm năng.",
+   "icon": "🛍️",
+   "thu_tu": 3,
+   "goi": [
+    "ban_hang",
+    "kho",
+    "thu_chi",
+    "nhan_don_website",
+    "thong_bao_ban_hang",
+    "mau_in_phieu_giao_hang",
+    "khach_tiem_nang",
+    "bieu_do_ban_hang",
+    "bao_cao_chuan",
+    "bo_ban_online"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "quan_an",
+   "ten": "Quán ăn – Cà phê",
+   "mo_ta": "Gọi món theo bàn, thu ngân, món bán chạy, chấm công & lương nhân viên, sổ thu chi.",
+   "icon": "🍜",
+   "thu_tu": 4,
+   "goi": [
+    "thu_chi",
+    "quan_an",
+    "nhan_su_luong",
+    "bao_cao_chuan",
+    "bo_quan_an"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "luu_tru",
+   "ten": "Homestay – Nhà nghỉ – Khách sạn mini",
+   "mo_ta": "Phòng, đặt phòng, lịch phòng, tiền cọc, doanh thu theo phòng / tháng.",
+   "icon": "🏨",
+   "thu_tu": 5,
+   "goi": [
+    "thu_chi",
+    "homestay",
+    "bao_cao_chuan",
+    "bo_luu_tru"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "nha_tro",
+   "ten": "Nhà trọ – Căn hộ cho thuê",
+   "mo_ta": "Hóa đơn tiền phòng hằng tháng (phòng + điện + nước + dịch vụ), thu tiền, người thuê còn nợ.",
+   "icon": "🏠",
+   "thu_tu": 6,
+   "goi": [
+    "ban_hang",
+    "thu_chi",
+    "vo_nha_tro",
+    "bao_cao_chuan",
+    "bo_nha_tro"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "cho_thue",
+   "ten": "Cho thuê thiết bị – xe – đồ sự kiện",
+   "mo_ta": "Tài sản cho thuê, hợp đồng, tiền cọc, quá hạn chưa trả, doanh thu theo tài sản.",
+   "icon": "🚚",
+   "thu_tu": 7,
+   "goi": [
+    "thu_chi",
+    "cho_thue",
+    "bao_cao_chuan",
+    "bo_cho_thue"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "sua_chua",
+   "ten": "Sửa chữa – Bảo hành (điện thoại, điện máy, xe)",
+   "mo_ta": "Phiếu nhận máy, trạng thái sửa, hẹn trả, bảo hành; bán linh kiện / phụ kiện kèm thuế.",
+   "icon": "🔧",
+   "thu_tu": 8,
+   "goi": [
+    "ban_hang",
+    "kho",
+    "thu_chi",
+    "sua_chua",
+    "sua_chua_khach_may",
+    "bao_cao_chuan",
+    "bo_sua_chua"
+   ],
+   "version": "1.1.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "spa_salon",
+   "ten": "Spa – Salon – Thẩm mỹ",
+   "mo_ta": "Lịch hẹn theo giờ, kỹ thuật viên, hóa đơn dịch vụ + bán mỹ phẩm, khách tiềm năng, lương.",
+   "icon": "💆",
+   "thu_tu": 9,
+   "goi": [
+    "ban_hang",
+    "kho",
+    "thu_chi",
+    "lich_hen",
+    "nhan_su_luong",
+    "khach_tiem_nang",
+    "bao_cao_chuan",
+    "bo_spa_salon"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "dao_tao",
+   "ten": "Trung tâm đào tạo – Lớp học",
+   "mo_ta": "Lớp, học viên, ghi danh, học phí còn nợ, tuyển sinh (khách tiềm năng), lương giáo viên.",
+   "icon": "🎓",
+   "thu_tu": 10,
+   "goi": [
+    "thu_chi",
+    "lop_hoc",
+    "khach_tiem_nang",
+    "nhan_su_luong",
+    "bao_cao_chuan",
+    "bo_dao_tao"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "dich_vu_du_an",
+   "ten": "Dịch vụ – Dự án (agency, IT, thi công nhỏ)",
+   "mo_ta": "Báo giá → hợp đồng → thu tiền theo đợt, dự án & công việc (Kanban/Gantt), đề nghị duyệt chi, khách tiềm năng.",
+   "icon": "📐",
+   "thu_tu": 11,
+   "goi": [
+    "ban_hang",
+    "thu_chi",
+    "chuoi_ban_hang",
+    "cong_viec_du_an",
+    "de_nghi_duyet",
+    "khach_tiem_nang",
+    "bao_cao_chuan",
+    "bo_dich_vu_du_an"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  },
+  {
+   "id": "van_phong",
+   "ten": "Văn phòng – Quản lý nội bộ",
+   "mo_ta": "Việc & dự án nội bộ, đề nghị & duyệt chi nhiều cấp, chấm công & lương, sổ thu chi. Ghép thêm vào bộ ngành bất kỳ.",
+   "icon": "🗂️",
+   "thu_tu": 12,
+   "goi": [
+    "thu_chi",
+    "cong_viec_du_an",
+    "de_nghi_duyet",
+    "nhan_su_luong",
+    "bao_cao_chuan",
+    "bo_van_phong"
+   ],
+   "version": "1.0.0",
+   "dung_thu_ngay": 7,
+   "khong_ghep": []
+  }
+ ]
+}
