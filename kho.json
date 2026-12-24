@@ -11,7 +11,6 @@
   "Bán lẻ",
   "Bán online",
   "Bán sỉ - Phân phối",
-  "Bán sỉ - phân phối",
   "Bất động sản",
   "Cho thuê",
   "Dịch vụ",
@@ -37,18 +36,19 @@
   {
    "id": "ban_hang",
    "ten": "Bán hàng, kho, công nợ",
-   "version": "1.2",
-   "phat_hanh": "2026-12-20",
+   "version": "1.3",
+   "phat_hanh": "2026-12-24",
    "requires_engine": "1.1",
    "nganh": [],
    "tu_khoa": [],
    "tom_tat": "Khách hàng, sản phẩm, nhập kho, đơn hàng nhiều dòng, thu tiền, công nợ, báo giá có VietQR",
+   "moi_nganh": false,
    "mo_ta": "Khách hàng, sản phẩm, nhập kho, đơn hàng nhiều dòng, thu tiền, công nợ, báo giá có VietQR",
    "can": "bo",
    "dung_thu_ngay": 0,
    "tv": false,
    "video": "",
-   "file": "goi/ban_hang-1.2.tcp",
+   "file": "goi/ban_hang-1.3.tcp",
    "loai": [
     "chuc_nang",
     "bao_cao",
@@ -56,6 +56,11 @@
     "mau_in"
    ],
    "nhat_ky": [
+    {
+     "version": "1.3",
+     "ngay": "2026-12-24",
+     "noi_dung": ""
+    },
     {
      "version": "1.2",
      "ngay": "2026-12-20",
@@ -66,24 +71,30 @@
   {
    "id": "kho",
    "ten": "Kho hàng – tồn kho",
-   "version": "1.1.0",
-   "phat_hanh": "2026-12-20",
+   "version": "1.2.0",
+   "phat_hanh": "2026-12-24",
    "requires_engine": "1.2",
    "nganh": [],
    "tu_khoa": [],
    "tom_tat": "Cài thêm cho Bán hàng: nhập kho, tồn kho từng sản phẩm, chặn bán quá tồn, cảnh báo hết hàng, giá trị tồn.",
+   "moi_nganh": false,
    "mo_ta": "Cài thêm cho Bán hàng: nhập kho, tồn kho từng sản phẩm, chặn bán quá tồn, cảnh báo hết hàng, giá trị tồn.",
    "can": "bo",
    "dung_thu_ngay": 0,
    "tv": false,
    "video": "",
-   "file": "goi/kho-1.1.0.tcp",
+   "file": "goi/kho-1.2.0.tcp",
    "loai": [
     "chuc_nang",
     "bao_cao",
     "bieu_do"
    ],
    "nhat_ky": [
+    {
+     "version": "1.2.0",
+     "ngay": "2026-12-24",
+     "noi_dung": ""
+    },
     {
      "version": "1.1.0",
      "ngay": "2026-12-20",
@@ -117,7 +128,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "chuoi_ban_hang",
@@ -126,7 +138,7 @@
    "phat_hanh": "2026-12-24",
    "requires_engine": "1.2",
    "nganh": [
-    "Bán sỉ - phân phối",
+    "Bán sỉ - Phân phối",
     "Dịch vụ",
     "Xây dựng - Nội thất",
     "Bán lẻ"
@@ -162,7 +174,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "mua_hang",
@@ -205,7 +218,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "khach_tiem_nang",
@@ -253,7 +267,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": true
   },
   {
    "id": "phan_cong_nhan_vien",
@@ -263,7 +278,7 @@
    "requires_engine": "1.0",
    "nganh": [
     "Bán lẻ",
-    "Bán sỉ - phân phối",
+    "Bán sỉ - Phân phối",
     "Dịch vụ"
    ],
    "tu_khoa": [],
@@ -291,7 +306,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bao_cao_ban_hang",
@@ -331,7 +347,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bieu_do_ban_hang",
@@ -370,7 +387,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "mau_in_phieu_giao_hang",
@@ -410,7 +428,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bao_cao_chuan",
@@ -436,7 +455,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_thuong_mai",
@@ -460,7 +480,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_ban_le",
@@ -486,7 +507,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "nhan_don_website",
@@ -528,7 +550,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "thong_bao_ban_hang",
@@ -569,7 +592,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_ban_online",
@@ -595,7 +619,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "quan_an",
@@ -640,7 +665,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "nhan_su_luong",
@@ -687,7 +713,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": true
   },
   {
    "id": "bo_quan_an",
@@ -711,7 +738,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "homestay",
@@ -740,7 +768,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_luu_tru",
@@ -764,7 +793,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "vo_nha_tro",
@@ -802,7 +832,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_nha_tro",
@@ -829,7 +860,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "cho_thue",
@@ -877,7 +909,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_cho_thue",
@@ -901,7 +934,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "sua_chua",
@@ -945,7 +979,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Thêm ô Ảnh hiện trạng / trước – sau; gửi link cho khách xem tiến độ sửa."
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "sua_chua_khach_may",
@@ -982,7 +1017,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_sua_chua",
@@ -1008,7 +1044,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "lich_hen",
@@ -1051,7 +1088,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_spa_salon",
@@ -1077,7 +1115,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "lop_hoc",
@@ -1124,7 +1163,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_dao_tao",
@@ -1150,7 +1190,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "cong_viec_du_an",
@@ -1200,7 +1241,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "de_nghi_duyet",
@@ -1211,7 +1253,7 @@
    "nganh": [
     "Văn phòng",
     "Xây dựng - Nội thất",
-    "Bán sỉ - phân phối",
+    "Bán sỉ - Phân phối",
     "Sản xuất",
     "Dịch vụ"
    ],
@@ -1248,7 +1290,8 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ]
+   ],
+   "moi_nganh": true
   },
   {
    "id": "bo_dich_vu_du_an",
@@ -1274,7 +1317,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_van_phong",
@@ -1298,7 +1342,8 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "gara_oto",
@@ -1343,7 +1388,8 @@
      "ngay": "2026-12-23",
      "noi_dung": "Bản đầu: xe, lệnh sửa chữa, phát sinh duyệt qua link, nhắc bảo dưỡng."
     }
-   ]
+   ],
+   "moi_nganh": false
   },
   {
    "id": "bo_gara_oto",
@@ -1369,7 +1415,8 @@
      "ngay": "2026-12-23",
      "noi_dung": ""
     }
-   ]
+   ],
+   "moi_nganh": false
   }
  ],
  "bo_nganh": [
@@ -1393,6 +1440,12 @@
     "bao_cao_chuan",
     "bo_thuong_mai"
    ],
+   "nen_ban_them": [
+    "tien_ve_sepay",
+    "hddt_ncc_a",
+    "ngan_hang_mau",
+    "nhan_su_luong"
+   ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
    "khong_ghep": []
@@ -1412,6 +1465,11 @@
     "bieu_do_ban_hang",
     "bao_cao_chuan",
     "bo_ban_le"
+   ],
+   "nen_ban_them": [
+    "tien_ve_sepay",
+    "hddt_ncc_a",
+    "nhan_don_website"
    ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
@@ -1435,6 +1493,10 @@
     "bao_cao_chuan",
     "bo_ban_online"
    ],
+   "nen_ban_them": [
+    "tien_ve_sepay",
+    "hddt_ncc_a"
+   ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
    "khong_ghep": []
@@ -1452,6 +1514,9 @@
     "bao_cao_chuan",
     "bo_quan_an"
    ],
+   "nen_ban_them": [
+    "khach_tiem_nang"
+   ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
    "khong_ghep": []
@@ -1467,6 +1532,10 @@
     "homestay",
     "bao_cao_chuan",
     "bo_luu_tru"
+   ],
+   "nen_ban_them": [
+    "nhan_su_luong",
+    "lich_hen"
    ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
@@ -1485,6 +1554,9 @@
     "bao_cao_chuan",
     "bo_nha_tro"
    ],
+   "nen_ban_them": [
+    "cho_thue"
+   ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
    "khong_ghep": []
@@ -1500,6 +1572,9 @@
     "cho_thue",
     "bao_cao_chuan",
     "bo_cho_thue"
+   ],
+   "nen_ban_them": [
+    "khach_tiem_nang"
    ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
@@ -1519,6 +1594,10 @@
     "sua_chua_khach_may",
     "bao_cao_chuan",
     "bo_sua_chua"
+   ],
+   "nen_ban_them": [
+    "lich_hen",
+    "khach_tiem_nang"
    ],
    "version": "1.1.0",
    "dung_thu_ngay": 7,
@@ -1540,6 +1619,9 @@
     "bao_cao_chuan",
     "bo_spa_salon"
    ],
+   "nen_ban_them": [
+    "phan_cong_nhan_vien"
+   ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
    "khong_ghep": []
@@ -1557,6 +1639,9 @@
     "nhan_su_luong",
     "bao_cao_chuan",
     "bo_dao_tao"
+   ],
+   "nen_ban_them": [
+    "lich_hen"
    ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
@@ -1578,6 +1663,10 @@
     "bao_cao_chuan",
     "bo_dich_vu_du_an"
    ],
+   "nen_ban_them": [
+    "hddt_ncc_a",
+    "nhan_su_luong"
+   ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
    "khong_ghep": []
@@ -1596,6 +1685,7 @@
     "bao_cao_chuan",
     "bo_van_phong"
    ],
+   "nen_ban_them": [],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
    "khong_ghep": []
@@ -1614,6 +1704,11 @@
     "lich_hen",
     "bao_cao_chuan",
     "bo_gara_oto"
+   ],
+   "nen_ban_them": [
+    "mua_hang",
+    "nhan_su_luong",
+    "khach_tiem_nang"
    ],
    "version": "1.0.0",
    "dung_thu_ngay": 7,
