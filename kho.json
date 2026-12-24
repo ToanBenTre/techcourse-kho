@@ -36,7 +36,7 @@
   {
    "id": "ban_hang",
    "ten": "Bán hàng, kho, công nợ",
-   "version": "1.3",
+   "version": "1.4",
    "phat_hanh": "2026-12-24",
    "requires_engine": "1.1",
    "nganh": [],
@@ -48,7 +48,7 @@
    "dung_thu_ngay": 0,
    "tv": false,
    "video": "",
-   "file": "goi/ban_hang-1.3.tcp",
+   "file": "goi/ban_hang-1.4.tcp",
    "loai": [
     "chuc_nang",
     "bao_cao",
@@ -56,6 +56,11 @@
     "mau_in"
    ],
    "nhat_ky": [
+    {
+     "version": "1.4",
+     "ngay": "2026-12-24",
+     "noi_dung": ""
+    },
     {
      "version": "1.3",
      "ngay": "2026-12-24",
@@ -224,7 +229,7 @@
   {
    "id": "khach_tiem_nang",
    "ten": "Khách hàng tiềm năng (CRM)",
-   "version": "1.1.1",
+   "version": "1.2.0",
    "phat_hanh": "2026-12-24",
    "requires_engine": "1.1",
    "nganh": [
@@ -243,12 +248,13 @@
     "chốt đơn"
    ],
    "tom_tat": "Không quên gọi lại khách: phễu theo giai đoạn, lịch chăm sóc, nhắc hôm nay",
+   "moi_nganh": true,
    "mo_ta": "Theo dõi khách tiềm năng theo giai đoạn, lịch chăm sóc, nhắc gọi lại, phễu bán hàng",
    "can": "mua",
    "dung_thu_ngay": 14,
    "tv": true,
    "video": "",
-   "file": "goi/khach_tiem_nang-1.1.1.tcp",
+   "file": "goi/khach_tiem_nang-1.2.0.tcp",
    "loai": [
     "chuc_nang",
     "bao_cao",
@@ -257,6 +263,11 @@
     "ngon_ngu"
    ],
    "nhat_ky": [
+    {
+     "version": "1.2.0",
+     "ngay": "2026-12-24",
+     "noi_dung": "Thêm nút Chuyển thành khách hàng: chống trùng số điện thoại, khách tiềm năng đã chuyển tự ẩn khỏi danh sách (không xóa)."
+    },
     {
      "version": "1.1.1",
      "ngay": "2026-12-24",
@@ -267,13 +278,12 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ],
-   "moi_nganh": true
+   ]
   },
   {
    "id": "phan_cong_nhan_vien",
    "ten": "Phân công khách hàng cho nhân viên",
-   "version": "1.0.1",
+   "version": "1.1.0",
    "phat_hanh": "2026-12-24",
    "requires_engine": "1.0",
    "nganh": [
@@ -282,13 +292,14 @@
     "Dịch vụ"
    ],
    "tu_khoa": [],
-   "tom_tat": "Mỗi khách hàng, đơn hàng có Người phụ trách. Nhân viên bán hàng chỉ thấy khách và đơn của mình; quản lý thấy hết. Báo nợ quá hạn thẳng cho người phụ trách.",
-   "mo_ta": "Mỗi khách hàng, đơn hàng có Người phụ trách. Nhân viên bán hàng chỉ thấy khách và đơn của mình; quản lý thấy hết. Báo nợ quá hạn thẳng cho người phụ trách.",
+   "tom_tat": "Mỗi khách hàng có nhân viên phụ trách (sale). Đơn mới tự lấy sale của khách, doanh số tính theo sale ghi trên từng đơn (khách đổi sale sau không làm đổi doanh số cũ). Nhân viên chỉ thấy khách và đơn của mình; quản lý thấy hết. Báo doanh số theo đơn và theo tiền đã thu.",
+   "moi_nganh": false,
+   "mo_ta": "Mỗi khách hàng có nhân viên phụ trách (sale). Đơn mới tự lấy sale của khách, doanh số tính theo sale ghi trên từng đơn (khách đổi sale sau không làm đổi doanh số cũ). Nhân viên chỉ thấy khách và đơn của mình; quản lý thấy hết. Báo doanh số theo đơn và theo tiền đã thu.",
    "can": "mien_phi",
    "dung_thu_ngay": 0,
    "tv": false,
    "video": "",
-   "file": "goi/phan_cong_nhan_vien-1.0.1.tcp",
+   "file": "goi/phan_cong_nhan_vien-1.1.0.tcp",
    "loai": [
     "mo_rong",
     "bao_cao",
@@ -296,6 +307,11 @@
     "ngon_ngu"
    ],
    "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-24",
+     "noi_dung": "Đơn tự lấy sale của khách; thêm báo cáo doanh số đã thu theo nhân viên."
+    },
     {
      "version": "1.0.1",
      "ngay": "2026-12-24",
@@ -306,8 +322,7 @@
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ],
-   "moi_nganh": false
+   ]
   },
   {
    "id": "bao_cao_ban_hang",
@@ -434,29 +449,35 @@
   {
    "id": "bao_cao_chuan",
    "ten": "Báo cáo chuẩn & xuất sổ sách",
-   "version": "1.0.0",
-   "phat_hanh": "2026-12-20",
+   "version": "1.1.0",
+   "phat_hanh": "2026-12-24",
    "requires_engine": "1.0",
    "nganh": [],
    "tu_khoa": [],
    "tom_tat": "Nhập – xuất – tồn theo kỳ, công nợ khách / nhà cung cấp, thu – chi – chênh lệch theo tháng; xuất sổ doanh thu, chi phí, thu tiền, hàng bán ra Excel. Bảng nào chưa cài thì báo cáo / mẫu đó tự ẩn.",
+   "moi_nganh": false,
    "mo_ta": "Nhập – xuất – tồn theo kỳ, công nợ khách / nhà cung cấp, thu – chi – chênh lệch theo tháng; xuất sổ doanh thu, chi phí, thu tiền, hàng bán ra Excel. Bảng nào chưa cài thì báo cáo / mẫu đó tự ẩn.",
    "can": "bo",
    "dung_thu_ngay": 0,
    "tv": false,
    "video": "",
-   "file": "goi/bao_cao_chuan-1.0.0.tcp",
+   "file": "goi/bao_cao_chuan-1.1.0.tcp",
    "loai": [
-    "bao_cao"
+    "bao_cao",
+    "ngon_ngu"
    ],
    "nhat_ky": [
+    {
+     "version": "1.1.0",
+     "ngay": "2026-12-24",
+     "noi_dung": ""
+    },
     {
      "version": "1.0.0",
      "ngay": "2026-12-20",
      "noi_dung": ""
     }
-   ],
-   "moi_nganh": false
+   ]
   },
   {
    "id": "bo_thuong_mai",
