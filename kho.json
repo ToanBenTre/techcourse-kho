@@ -1438,6 +1438,40 @@
     }
    ],
    "moi_nganh": false
+  },
+  {
+   "id": "bang_dinh_khoan",
+   "ten": "Bảng định khoản (xuất cho phần mềm kế toán)",
+   "version": "1.0.0",
+   "phat_hanh": "2026-12-26",
+   "requires_engine": "1.4",
+   "nganh": [],
+   "tu_khoa": [
+    "định khoản",
+    "kế toán",
+    "tài khoản",
+    "misa",
+    "xuất kế toán"
+   ],
+   "tom_tat": "Khai tài khoản Nợ / Có để xuất file cho phần mềm kế toán",
+   "moi_nganh": true,
+   "mo_ta": "Kế toán tự khai tài khoản Nợ / Có theo Bảng, Thu/Chi, Nhóm, Hình thức, Chi nhánh, Ngân hàng (có cả tiểu khoản). Mẫu xuất ghi {{tk_no}} / {{tk_co}} là Hub tự tra. Hub không hạch toán, chỉ đổi mã khi xuất file.",
+   "can": "mien_phi",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/bang_dinh_khoan-1.0.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "ngon_ngu"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.0.0",
+     "ngay": "2026-12-26",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
   }
  ],
  "bo_nganh": [
