@@ -1,10 +1,21 @@
 {
  "ten": "Kho chức năng TechCourse Hub",
- "cap_nhat": "2026-12-26",
+ "cap_nhat": "2027-01-01",
  "hub": {
-  "version": "1.2",
+  "version": "1.5",
   "link": "https://techcourse.vn",
-  "ghi_chu": ""
+  "ghi_chu": "Hub bản 1.5",
+  "file": "hub/TechCourseHub_1.5.zip",
+  "sha256": "5fb58b9c7fa933a1de81cffabb02978f459f01a6822bbf9bb485cfd35210eb50",
+  "chu_ky": "oKrx4nDNcDJj91qJzD8ml_jhzJL-8A0IwRUOzTap6P6Jg2-XxjlqB4ndCSQ8h0yv5sQ4daUj8xRIG7oNIBHpc07udbH7pLW2YtXhPA-A8hkPxQ2q62lwTJDVsTK0_qKvM0bS44S2dEF4D1asg62GArwXBvdCqtJCu2CeEFTOT4-Ym7s_tTIvUIpySWnlxLXTF8l9meWX6OLg70ofJFIYMFHAS0Rq0pph0DwRVASIhtmHIkej5nwK5XnM1mCr6fqkoe6EBWzDS56kMoZxZZbGdYA1O2nFjLdcWiyBM_9XeUgF-J54BIS_uGf5ZYs7zg1vGZvIJBE75ef0GiFVqApL-A==",
+  "ngay": "2027-01-01",
+  "nhat_ky": [
+   {
+    "version": "1.5",
+    "ngay": "2027-01-01",
+    "noi_dung": "Hub bản 1.5"
+   }
+  ]
  },
  "nganh": [
   "Agency - Marketing",
