@@ -1229,8 +1229,8 @@
   {
    "id": "cong_viec_du_an",
    "ten": "Công việc & dự án",
-   "version": "1.1.1",
-   "phat_hanh": "2026-12-24",
+   "version": "1.2.1",
+   "phat_hanh": "2027-01-01",
    "requires_engine": "1.2",
    "nganh": [
     "Dịch vụ",
@@ -1249,12 +1249,13 @@
     "trello"
    ],
    "tom_tat": "Giao việc kiểu Trello: kéo thả trạng thái, lịch, tiến độ dự án, file đính kèm",
+   "moi_nganh": false,
    "mo_ta": "Giao việc, theo dõi tiến độ dự án: bảng Kanban kéo thả, lịch, biểu đồ tiến độ, đính kèm ảnh/file, bình luận @nhắc tên, nhắc việc trễ hạn.",
    "can": "mien_phi",
    "dung_thu_ngay": 0,
    "tv": false,
    "video": "",
-   "file": "goi/cong_viec_du_an-1.1.1.tcp",
+   "file": "goi/cong_viec_du_an-1.2.1.tcp",
    "loai": [
     "chuc_nang",
     "bao_cao",
@@ -1265,6 +1266,11 @@
    ],
    "nhat_ky": [
     {
+     "version": "1.2.1",
+     "ngay": "2027-01-01",
+     "noi_dung": "Nhắc việc trễ hạn gửi cả Zalo / Email / Telegram của người làm (kênh họ đã kết nối)"
+    },
+    {
      "version": "1.1.1",
      "ngay": "2026-12-24",
      "noi_dung": "Bản đầu tiên"
@@ -1274,8 +1280,7 @@
      "ngay": "2026-12-20",
      "noi_dung": "Bản đầu tiên"
     }
-   ],
-   "moi_nganh": false
+   ]
   },
   {
    "id": "de_nghi_duyet",
