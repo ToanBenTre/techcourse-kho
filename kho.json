@@ -28,6 +28,7 @@
   "Gara ô tô",
   "Giáo dục - Trung tâm",
   "Gym - Lớp học",
+  "Kinh doanh",
   "Kỹ thuật - Bảo trì",
   "Mọi ngành",
   "Nha khoa - Phòng khám",
@@ -1480,6 +1481,52 @@
     {
      "version": "1.0.0",
      "ngay": "2026-12-26",
+     "noi_dung": "Bản đầu tiên"
+    }
+   ]
+  },
+  {
+   "id": "viec_nhom",
+   "ten": "Việc nhóm: bước nhỏ, việc lặp lại, nhắc Zalo",
+   "version": "1.4.0",
+   "phat_hanh": "2027-01-01",
+   "requires_engine": "1.5",
+   "nganh": [
+    "Văn phòng",
+    "Dịch vụ",
+    "Agency - Marketing",
+    "Kinh doanh"
+   ],
+   "tu_khoa": [
+    "giao việc",
+    "nhắc việc",
+    "zalo",
+    "task",
+    "việc lặp lại",
+    "checklist",
+    "báo cáo tuần",
+    "eisenhower"
+   ],
+   "tom_tat": "Giao việc có bước nhỏ, việc lặp lại tự tạo, nhắc qua Zalo, tổng kết tuần tự gửi",
+   "moi_nganh": false,
+   "mo_ta": "Bổ trợ gói Công việc & dự án: chia việc thành bước nhỏ (tick xong từng bước, tự tính %), việc lặp lại tự tạo (hằng ngày / tuần / tháng), ma trận ưu tiên Làm ngay · Lên lịch · Làm nhanh · Để sau, nhắc người làm qua Zalo / Email / Telegram, tổng kết tuần gửi quản lý, thống kê tháng xong bao nhiêu, trễ bao nhiêu.",
+   "can": "bo",
+   "dung_thu_ngay": 0,
+   "tv": false,
+   "video": "",
+   "file": "goi/viec_nhom-1.4.0.tcp",
+   "loai": [
+    "chuc_nang",
+    "bao_cao",
+    "bieu_do",
+    "thong_bao",
+    "ngon_ngu",
+    "tu_dong"
+   ],
+   "nhat_ky": [
+    {
+     "version": "1.4.0",
+     "ngay": "2027-01-01",
      "noi_dung": "Bản đầu tiên"
     }
    ]
